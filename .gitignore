@@ -1,0 +1,44 @@
+# Keep input documentation, never commit source CSVs.
+/01_Raw_Data/*
+!/01_Raw_Data/README.md
+/02_Processed_Data/
+/04_Results/
+/04_results/
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.xls
+*.pbix
+*.pbit
+*.zip
+*.7z
+*.rar
+*.pickle
+*.pkl
+# Generated figures and exported notebook outputs.
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.html
+/Threshold_sensitivity__common_support.json
+/Common_support__OEE_range_across_scenarios.json
+/Frozen_reference_selection__common_support.json
+# Python and Jupyter local files.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+# Editor and OS files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Credentials and private configuration.
+.env
+.env.*
+*.pem
+*.key

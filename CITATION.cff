@@ -1,0 +1,23 @@
+# DRAFT: replace the author placeholders with the confirmed software authors
+# before sharing this repository. Do not invent a DOI, ORCID or publication date.
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Beyond OEE Measurement: Computational Research Artifact"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: "RAMOS CLORIO"
+    given-names: "MAURICIO"
+  - family-names: "RAMIREZ NEGRETE"
+    given-names: "JESSICA ESTEFANIA"
+abstract: >-
+  Computational workflow for assessing the numerical and diagnostic robustness
+  of Overall Equipment Effectiveness under industrial data constraints.
+  Includes temporal data auditing, cycle reconstruction, scenario modeling,
+  robustness analysis, and a synthetic data generator. The synthetic data
+  demonstrate the workflow and do not reproduce the original industrial results.
+keywords:
+  - Overall Equipment Effectiveness
+  - industrial data quality
+  - robustness analysis
+  - computational reproducibility
