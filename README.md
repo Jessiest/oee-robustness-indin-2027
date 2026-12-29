@@ -133,7 +133,3 @@ Linux or macOS:
 ```
 
 The supplied [synthetic reference results](reporting-audit-v5/synthetic_results/) contain only fictional simulation outputs. The original demonstration and authorized industrial workflow are separate; detailed commands for the latter are in the supplement README.
-
-## Citation and permissions
-
-Manuscript: *Auditing OEE Reports under Incomplete Industrial Data: A Case Study and Controlled Fault Tests*, prepared for IEEE INDIN 2027. Use the actual repository revision for computational reproducibility. No DOI or publication identifier has been assigned in this draft. Code and data distribution and the final software license are subject to authorization by the relevant rights holders. Do not redistribute restricted material.
